@@ -1,0 +1,48 @@
+# --- Terraform ---
+# Répertoire local des providers et modules téléchargés par `terraform init`
+**/.terraform/*
+# Fichiers d'état : contiennent des données sensibles, stockés dans S3
+*.tfstate
+*.tfstate.*
+# Logs de crash
+crash.log
+crash.*.log
+# Fichiers de plan (peuvent contenir des valeurs sensibles)
+*.tfplan
+tfplan
+# Surcharges locales
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+# Variables locales / secrètes (les *.tfvars d'environnement restent versionnés)
+*.auto.tfvars
+secret.tfvars
+*.secret.tfvars
+# Fichier CLI Terraform (peut contenir un token)
+.terraformrc
+terraform.rc
+
+# --- Identifiants AWS / secrets ---
+.aws/
+credentials
+*.pem
+*.key
+.env
+.env.*
+*.secret
+
+# --- Infracost ---
+.infracost/
+infracost*.json
+
+# --- Éditeurs / OS ---
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# --- Consignes du cours (PDF non versionnés) ---
+*.pdf
